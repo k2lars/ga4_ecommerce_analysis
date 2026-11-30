@@ -2,7 +2,7 @@
 
 *Analysis of Google's GA4 sample ecommerce data, November 2020 to January 2021. Status: complete.*
 
-## Executive summary
+## Executive Summary
 
 I'm using Google's public GA4 sample ecommerce dataset from the Google Merchandise Store in BigQuery (obfuscated data, November 1, 2020 to January 31, 2021) to answer one question: where does ecommerce performance break down? I validated the data first, then looked for gaps by device, country, funnel step and acquisition channel.
 
@@ -10,7 +10,7 @@ I'm using Google's public GA4 sample ecommerce dataset from the Google Merchandi
 
 [View the Looker Studio dashboard](https://datastudio.google.com/reporting/9c4cbb84-5080-447c-8f83-53215310d3f7)
 
-## What I found
+## What I Found
 
 **Duplicate purchase events inflate revenue.** 326 transaction IDs repeat in the raw export, which makes recorded revenue about 7% higher than revenue counting each ID once ($330,348 against $308,200). Most repeats fire less than a second apart, which suggests a purchase tag firing twice.
 
@@ -29,7 +29,7 @@ I'm using Google's public GA4 sample ecommerce dataset from the Google Merchandi
 
 **Channels differ at the same step.** About 55% to 67% of checkout starts reach payment, depending on first-touch channel, while payment-to-purchase is about 65% in every channel. Referral's lead is probably inflated, because about 26k users appear to come from the store's own domain (likely self-referral tracking issue). There is no ad cost data, so nothing here speaks to return on ad spend.
 
-## Opportunity and recommendation
+## Opportunity and Recommendation
 
 Raising the share of checkout starts that reach payment by 3 to 5 points would add roughly $10k to $25k in revenue over these 92 days (3% to 8%), assuming recovered shoppers buy at same 65% rate. Numbers are for illustrative purposes and are not a forecast.
 
@@ -39,9 +39,9 @@ I recommend an A/B test of a simplified checkout, such as guest checkout or a sh
 
 This is an obfuscated sample dataset covering 3 full months (92 days), and the findings describe the raw BigQuery export. Channel results are first-touch, and about a fifth of users can't be classified. The data shows where shoppers leave, not why. The queries, the full numbers, the statistical tests and the open questions are in [detailed findings](detailed_findings.md).
 
-## How I worked
+## How I Worked
 
-I ran every query in BigQuery, checked the results against earlier totals as I went, and chose the question and the direction of the analysis. I used Claude AI throughout as a reviewer, mainly to help debug SQL errors and check my reasoning. My SQL experience is still developing, and this project is part of how I'm building it. I also used Claude's assistance with the formatting of the README and detailed_findings text files, given this project was my introduction to GitHub. 
+I ran every query in BigQuery, checked the results against earlier totals as I went, and chose the question and the direction of the analysis. I used Claude AI throughout as a reviewer, mainly to help debug SQL errors. My SQL experience is still developing, and this project is part of how I'm building it. I also used Claude's assistance with the formatting of the two text files, given this project was my introduction to GitHub. 
 
 ## Repository contents
 

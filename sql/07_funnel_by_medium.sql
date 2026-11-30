@@ -1,11 +1,7 @@
--- Purpose: Check whether conversion and checkout drop-off differ by
---   acquisition medium (traffic_source.medium).
+-- Purpose: Check whether conversion and checkout drop-off differ by acquisition medium (traffic_source.medium).
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: for each medium, sessions that added to cart, began checkout,
---   added payment info and purchased.
--- Note: traffic_source describes how the user was first acquired, not the
---   channel of each session. "<Other>" and "(data deleted)" values are
---   not usable. A purchase is a purchase event with revenue above zero.
+-- Output: for each medium, sessions that added to cart, began checkout, added payment info and purchased.
+-- Note: traffic_source describes how the user was first acquired, not the channel of each session. "<Other>" and "(data deleted)" values are not usable. A purchase is a purchase event with revenue above zero.
 
 WITH
   session_events AS (

@@ -1,13 +1,15 @@
 # ga4_ecommerce_analysis
 Analysis of GA4 sample ecommerce data (11/2020 - 01/2021)
 
-*Status: the analysis and Google Data Studio dashboard are complete. The executive summary is next.*
-
 ## About this project
 
 I'm using Google's public GA4 sample ecommerce dataset in BigQuery (obfuscated Google Merchandise Store data from November 1, 2020 to January 31, 2021) to answer one question: where does ecommerce performance break down? Before analyzing performance I checked that the data could be trusted. Then I looked for gaps by device, country, shopping-funnel step and acquisition channel, and sized the biggest one.
 
 **Short version:** conversion is about 1.2% (4,451 orders from 360,129 sessions) and doesn't differ meaningfully by device or country. The biggest controllable loss is in checkout: about 60% of sessions that begin checkout don't buy, and most of that loss happens before payment details are entered. That drop is store-wide, so I propose a test of the checkout step and estimate what it could be worth.
+
+## Google Data Studio dashboard 
+
+https://datastudio.google.com/reporting/9c4cbb84-5080-447c-8f83-53215310d3f7
 
 ## Duplicate purchase check
 
@@ -87,11 +89,3 @@ At about 120 checkout starts a day, detecting a 3-point lift (95% confidence, 80
 ## A note on the queries
 
 The second query includes a few columns (`unique_device_types`, `unique_browsers` and `time_lapse`) that aren't used in the final output. I added them while investigating the repeats. The device and browser columns showed at most two of each per ID and no clear pattern, so they didn't change the finding.
-
-## Google Data Studio dashboard 
-
-https://datastudio.google.com/reporting/9c4cbb84-5080-447c-8f83-53215310d3f7
-
-## Next
-
-- Write a short executive summary

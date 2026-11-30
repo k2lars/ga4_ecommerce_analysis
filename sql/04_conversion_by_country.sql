@@ -1,9 +1,7 @@
 -- Purpose: Compare conversion rate (orders / sessions) by geographic location (country).
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: sessions, orders and conversion rate for each location.
--- Note: orders are distinct transaction IDs on purchase events,
---   excluding blank or "(not set)" IDs. A session is a unique
---   user_pseudo_id + ga_session_id combination.
+-- Output: sessions, orders and conversion rate for the 10 locations with the most sessions.
+-- Note: orders are distinct transaction IDs on purchase events, excluding blank or "(not set)" IDs. A session is a unique user_pseudo_id + ga_session_id combination.
 
 WITH
   session_events AS (

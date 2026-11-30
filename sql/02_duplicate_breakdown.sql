@@ -1,11 +1,7 @@
--- Purpose: Break repeated purchase transaction IDs into "clean repeat"
---   (one user, one revenue amount) vs. "mixed" (multiple users or amounts),
---   to separate true duplicate events from IDs that may be separate orders.
+-- Purpose: Break repeated purchase transaction IDs into "clean repeat" (one user, one revenue amount) vs. "mixed" (multiple users or amounts), to separate true duplicate events from IDs that may be separate orders.
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: repeated IDs, total events, recorded revenue, and revenue counted
---   once, for each repeat type.
--- Note: unique_device_types, unique_browsers and time_lapse were added while
---   investigating the repeats; they are not used in the final output.
+-- Output: repeated IDs, total events, recorded revenue, and revenue counted once, for each repeat type.
+-- Note: unique_device_types, unique_browsers and time_lapse were added while investigating the repeats. They are not used in the final output.
 
 WITH per_id AS (
   SELECT

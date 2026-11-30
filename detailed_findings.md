@@ -31,7 +31,7 @@ Some purchase events have no usable ID. Of 883 events with a blank or "(not set)
 
 Conversion rate was similar across devices: desktop 1.22%, mobile 1.27% and tablet 1.04% (`sql/03_conversion_by_device.sql`). The differences are small enough that they could easily be chance. Device counts add up to 4,459 orders instead of 4,451, likely because a few transaction IDs appear under more than one device category.
 
-Among the ten countries with the most sessions, conversion rate ranged from 1.0% to 1.59% (sql/04_conversion_by_country.sql). Spain was highest at 1.59% against 1.23% for all other sessions. With ten countries compared an outlier can be expected. Given Spain also accounts for only 1.9% of sessions, I treat it as a lead and not a finding. Ruling out device and country is still a useful result because it points to where to look next.
+Among the ten countries with the most sessions, conversion rate ranged from 1.0% to 1.59% (`sql/04_conversion_by_country.sql`). Spain was highest at 1.59% against 1.23% for all other sessions. With ten countries compared an outlier can be expected. Given Spain also accounts for only 1.9% of sessions, I treat it as a lead and not a finding. Ruling out device and country is still a useful result because it points to where to look next.
 
 ## Where the funnel breaks down
 

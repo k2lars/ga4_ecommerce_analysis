@@ -1,13 +1,7 @@
--- Purpose: Count sessions reaching each stage of the shopping funnel to
---   find where shoppers drop off.
+-- Purpose: Count sessions reaching each stage of the shopping funnel to find where shoppers drop off.
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: one row with the number of sessions that viewed an item, added
---   to cart, began checkout, added shipping info, added payment info and
---   purchased.
--- Note: each column counts distinct sessions that fired the event at least
---   once. purchased_any counts any purchase event; purchased_with_revenue
---   counts purchase events with revenue above zero and is the number used
---   in the analysis.
+-- Output: one row with the number of sessions that viewed an item, added to cart, began checkout, added shipping info, added payment info and purchased.
+-- Note: each column counts distinct sessions that fired the event at least once. purchased_any counts any purchase event; purchased_with_revenue counts purchase events with revenue above zero and is the number used in the analysis.
 
 WITH
   session_events AS (

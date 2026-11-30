@@ -14,7 +14,7 @@ I'm using Google's public GA4 sample ecommerce dataset from the Google Merchandi
 
 **Duplicate purchase events inflate revenue.** 326 transaction IDs repeat in the raw export, which makes recorded revenue about 7% higher than revenue counting each ID once ($330,348 against $308,200). Most repeats fire less than a second apart, which suggests a purchase tag firing twice.
 
-**Device and country don't explain performance.** Conversion rate is between 1.04% and 1.27% across devices, with no statistically significant difference by country.
+**Device and country don't explain performance.** Conversion rate is between 1.04% and 1.27% across devices, with no country difference being significant enough to rely on.
 
 **Checkout is where shoppers leave.** Of 11,106 sessions that began checkout, 6,660 (about 60%) did not purchase, and 4,291 of those never entered payment details. After that step, about 65% buy. The pattern is the same on desktop, mobile and tablet.
 

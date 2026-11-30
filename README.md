@@ -8,7 +8,7 @@ I'm using Google's public GA4 sample ecommerce dataset from the Google Merchandi
 
 **Short version:** conversion rate is about 1.2% (4,451 orders from 360,129 sessions) and doesn't differ meaningfully by device or country. The biggest controllable loss is in checkout: about 60% of sessions that begin checkout don't buy, and most of that loss happens before payment details are entered. That drop is store-wide, so I propose a test of the checkout step and estimate what it could be worth.
 
-[View the Looker Studio dashboard](https://datastudio.google.com/reporting/9c4cbb84-5080-447c-8f83-53215310d3f7)
+[View the Google Data Studio dashboard](https://datastudio.google.com/reporting/9c4cbb84-5080-447c-8f83-53215310d3f7)
 
 ## What I Found
 

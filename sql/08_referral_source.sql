@@ -1,12 +1,7 @@
--- Purpose: Check whether the high conversion of the "referral" medium is
---   driven by the store's own domain appearing as a referral source
---   (self-referral).
+-- Purpose: Check whether the high conversion of the "referral" medium is driven by the store's own domain appearing as a referral source (self-referral).
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: for each referral source, sessions that added to cart, began
---   checkout, added payment info and purchased, plus conversion rate.
--- Note: limited to traffic_source.medium = 'referral'. traffic_source
---   describes how the user was first acquired. A purchase is a purchase
---   event with revenue above zero.
+-- Output: for each referral source, sessions that added to cart, began checkout, added payment info and purchased, plus conversion rate.
+-- Note: limited to traffic_source.medium = 'referral'. traffic_source describes how the user was first acquired. A purchase is a purchase event with revenue above zero.
 
 WITH
   session_events AS (

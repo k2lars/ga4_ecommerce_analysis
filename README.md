@@ -41,7 +41,7 @@ This is an obfuscated sample dataset covering 3 full months (92 days), and the f
 
 ## How I Worked
 
-I ran every query in BigQuery, checked the results against earlier totals as I went, and chose the question and the direction of the analysis. I used Claude AI throughout as a reviewer, mainly to help debug SQL errors. My SQL experience is still developing, and this project is part of how I'm building it. I also used Claude's assistance with the formatting of the two text files, given this project was my introduction to GitHub. 
+I ran every query in BigQuery, checked the results against earlier totals as I went, and chose the question and the direction of the analysis. I used Claude AI throughout as a reviewer, mainly to troubleshoot SQL. My SQL experience is still developing, and this project is part of how I'm building it. I also used Claude's assistance with the formatting of the two text files, given this project was my introduction to GitHub. 
 
 ## Repository contents
 

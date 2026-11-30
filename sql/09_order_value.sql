@@ -1,10 +1,7 @@
--- Purpose: Measure average and median order value, used to size the
---   checkout opportunity.
+-- Purpose: Measure average and median order value, used to size the checkout opportunity.
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: order count, total revenue, average order value and median
---   order value.
--- Note: revenue is counted once per transaction ID (MAX per ID), and
---   blank or "(not set)" IDs are excluded.
+-- Output: order count, total revenue, average order value and median order value.
+-- Note: revenue is counted once per transaction ID (MAX per ID), and blank or "(not set)" IDs are excluded.
 
 WITH
   orders AS (

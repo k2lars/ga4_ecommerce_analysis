@@ -1,12 +1,7 @@
--- Purpose: Check how purchase events relate to sessions and transaction IDs,
---   to decide how to count a purchase in the funnel.
+-- Purpose: Check how purchase events relate to sessions and transaction IDs, to decide how to count a purchase in the funnel.
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: Query A splits purchase sessions by whether the transaction ID is
---   valid. Query B counts purchase events with no usable ID and the
---   revenue they carry.
--- Note: sessions with a NULL transaction ID match neither the IN nor the
---   NOT IN condition, so they appear in neither valid nor no-ID counts.
---   Run each query separately.
+-- Output: Query A splits purchase sessions by whether the transaction ID is valid. Query B counts purchase events with no usable ID and the revenue they carry.
+-- Note: sessions with a NULL transaction ID match neither the IN nor the NOT IN condition, so they appear in neither valid nor no-ID counts. Run each query separately.
 
 -- Query A
 WITH

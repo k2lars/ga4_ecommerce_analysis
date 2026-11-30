@@ -1,9 +1,6 @@
--- Purpose: Check whether duplicate purchase events overstate revenue.
---   Compares total purchase events and recorded revenue against distinct
---   transaction IDs and revenue counted once per ID.
+-- Purpose: Check whether duplicate purchase events overstate revenue. Compares total purchase events and recorded revenue against distinct transaction IDs and revenue counted once per ID.
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: total purchase events, distinct orders, recorded revenue, and
---   revenue counted once (MAX per transaction ID).
+-- Output: total purchase events, distinct orders, recorded revenue, and revenue counted once (MAX per transaction ID).
 -- Note: Excludes purchases with a blank or "(not set)" transaction ID.
 
 WITH per_order AS (

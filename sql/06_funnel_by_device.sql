@@ -1,11 +1,7 @@
 -- Purpose: Check whether the checkout drop-off differs by device category.
 -- Data: GA4 sample ecommerce dataset, 2020-11-01 to 2021-01-31
--- Output: for each device category, sessions that added to cart, began
---   checkout, added payment info and purchased.
--- Note: each column counts distinct sessions that fired the event at least
---   once. A purchase is a purchase event with revenue above zero.
---   add_shipping_info is left out because it fires almost exactly when
---   begin_checkout does.
+-- Output: for each device category, sessions that added to cart, began checkout, added payment info and purchased.
+-- Note: each column counts distinct sessions that fired the event at least once. A purchase is a purchase event with revenue above zero. add_shipping_info is left out because it appears in nearly the same sessions as begin_checkout (11,105 vs 11,106), so it doesn't add a separate funnel step.
 
 WITH
   session_events AS (

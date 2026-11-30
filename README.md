@@ -37,7 +37,7 @@ I recommend an A/B test of a simplified checkout, such as guest checkout or a sh
 
 ## Limitations
 
-This is an obfuscated sample dataset covering 3 full months (92 days), and the findings describe the raw BigQuery export. Channel results are first-touch, and about a fifth of users can't be classified. The data shows where shoppers leave, not why. The queries, the full numbers, the statistical tests and the open questions are in [detailed findings](detailed_findings.md).
+This is an obfuscated sample dataset covering 3 full months (92 days), and the findings describe the raw BigQuery export. Channel results are first-touch, and about a fifth of users can't be classified. The data shows where shoppers leave, not why. The queries, the full numbers and the open questions are in [detailed findings](detailed_findings.md).
 
 ## How I Worked
 
